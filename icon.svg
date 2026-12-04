@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#fbf8f1"/>
+  <circle cx="256" cy="256" r="178" fill="none" stroke="#d9381e" stroke-width="26"/>
+  <circle cx="256" cy="256" r="148" fill="none" stroke="#d9381e" stroke-width="8"/>
+  <text x="256" y="335" font-size="220" text-anchor="middle" fill="#d9381e" font-family="'Hiragino Mincho ProN','Yu Mincho',serif" font-weight="700">毎</text>
+</svg>

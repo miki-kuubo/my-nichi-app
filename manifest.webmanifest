@@ -1,0 +1,13 @@
+{
+  "name": "My Nichi",
+  "short_name": "My Nichi",
+  "description": "A stamp card for your habits.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#efe7d8",
+  "theme_color": "#efe7d8",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

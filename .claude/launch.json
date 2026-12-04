@@ -1,0 +1,17 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "mai-nichi",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": ["-m", "http.server", "5173"],
+      "port": 5173
+    },
+    {
+      "name": "mai-nichi-test",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": ["-m", "http.server", "5174"],
+      "port": 5174
+    }
+  ]
+}

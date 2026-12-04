@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>My Nichi · a stamp card for your habits</title>
+  <meta name="description" content="Pick your goals, choose a few habits, and stamp your card every day." />
+  <meta name="theme-color" content="#efe7d8" />
+  <link rel="icon" href="icon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="icon.svg" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Shippori+Mincho+B1:wght@700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&family=Zen+Maru+Gothic:wght@500;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="margin-mark" aria-hidden="true">毎日</div>
+
+  <div class="wrap">
+    <header class="masthead">
+      <div class="brand"><span class="brand-k">毎日</span> My Nichi</div>
+      <div class="brand-date" id="brandDate"></div>
+    </header>
+
+    <nav id="tabs" class="tabs hidden" aria-label="Main">
+      <button data-tab="today" class="tab"><span class="tab-k">今日</span><span class="tab-en">Today</span></button>
+      <button data-tab="me" class="tab"><span class="tab-k">私</span><span class="tab-en">Me</span></button>
+      <button data-tab="stats" class="tab"><span class="tab-k">記録</span><span class="tab-en">Ledger</span></button>
+      <button data-tab="habits" class="tab"><span class="tab-k">習慣</span><span class="tab-en">Habits</span></button>
+      <button data-tab="help" class="tab"><span class="tab-k">助</span><span class="tab-en">Help</span></button>
+    </nav>
+
+    <main id="app" class="sheet"></main>
+
+    <footer class="foot">Saved in this browser only · <span id="footCount"></span></footer>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
